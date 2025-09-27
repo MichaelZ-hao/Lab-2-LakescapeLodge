@@ -1,0 +1,133 @@
+﻿/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: Michael Zhao
+   Date:   2025.9.24
+   
+   Filename: lake_styles.css
+
+*/
+/* Definition of the character encoding */
+@charset "utf-8";
+/* Application of the web fonts */
+@font-face {
+   font-family: myfont;
+   src: url(cac_champagne.woff);
+   font-weight: normal;
+}
+@font-face {
+   font-family: myfont2;
+   src: url(DobkinPlain.woff);
+   font-weight: normal;
+}
+/* Link hover effect */
+a:hover{
+   text-decoration: underline;
+}
+/*Setting background colour*/
+body{
+   background-color:#CBCC8A;
+   color: white;
+}
+/* Header style */
+header{
+   background-color: #784A78;
+   font-size: 1.5em;
+   height: 200px;
+}
+nav a{
+   color:rgba(175,138,177,0.8);
+   text-decoration: none;
+   margin-top: 15px;
+}
+/* Left column styles */
+#leftcol{
+   background-color: black;
+}
+#leftcol p{
+   padding: 5px 20px;
+   font-size: 20px;
+}
+#leftcol aside{
+   background-color: #E3A28E;
+}
+#leftcol aside+aside{
+   background-color: #D1BB72;
+}
+
+/* Main title in left column */
+#leftcol>h1{
+   font-size: 3.5em;
+   font-weight: lighter;
+   font-family: myfont;
+   margin-top: 20px;
+   margin-bottom: 20px;
+   margin-left: 10px;
+}
+
+/* Setting asides styles */
+aside h1{
+   text-align: center;
+   margin-top: 5px;
+   margin-bottom: 10px;
+}
+aside h2{
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+aside h2+p{
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+aside a{
+   color: #f47185;
+}
+aside li{
+   font-size: 18px;
+}
+
+/* Right column styles */
+#rightcol li{
+   list-style-type: none;
+}
+#rightcol{
+   padding-left: 40px;
+   background-color: #582D5A;
+}
+#rightcol ul a{
+   text-align: center;
+   color: #a47ea5;
+}
+
+#rightcol h2{
+   font-family: myfont;
+   font-weight: lighter;
+   font-size: 2em;
+}
+
+/* Blockquote styles */
+blockquote{
+   font-size: 20px;
+   color: #B78ADC;
+   margin-left: 10px;
+   margin-right: 30px;
+   margin-top: 134px;
+}
+blockquote::before{
+   content: "“";
+   font-size: 1.8em;
+}
+blockquote::after{
+   content: "”";
+   font-size: 1.8em;
+}
+/* Footer style */
+footer{
+   font-family: myfont2;
+   text-align: center;
+   background-color: #4D464E;
+}
+

@@ -1,0 +1,139 @@
+﻿@charset "utf-8";
+
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   The Great Lakescape Lodge Layout Styles
+   Filename: lake_layout.css
+
+*/
+
+
+/* Structural Styles */
+
+body {
+	margin: 0 auto;
+	width: 100%;
+	max-width: 1020px;
+	min-width: 640px;
+	display: grid;
+	grid-template-columns: 70% 30%;
+	grid-template-areas:
+		"header header"
+		"leftcol rightcol"
+		"footer footer" ;
+}
+body>header{
+	grid-area: header;
+}
+body > header > img {
+	width: 100%;
+	display: block;
+	margin: 0;
+}
+
+body > section#leftcol {
+	grid-area: leftcol;
+	margin: 0;
+	display: grid;
+	grid-template-columns: repeat(2,1fr);
+	column-gap: 35px;
+	grid-template-areas:
+		"title title"
+		"pho pho"
+		"art1 art1"
+		"art2 art2"
+		"art3 art3"
+		"art4 art4"
+		"aside1 aside2" ;
+	row-gap: 0px;
+}
+
+body > section#rightcol {
+	grid-area: rightcol;
+}
+
+footer {
+	grid-area: footer;
+}
+
+address, article, aside, blockquote, body, cite, 
+div, dl, dt, dd, em, figcaption, figure, footer, 
+h1, h2, h3, h4, h5, h6, header, html, img, 
+li, main, nav, ol, p, section, span, ul {
+
+   -webkit-box-sizing: border-box;
+   -moz-box-sizing: border-box;
+   box-sizing: border-box;  
+}
+
+
+/* Header Navigation */
+
+header > nav {
+	display: table;
+	width: 100%;
+}
+
+header > nav > ul {
+	display: table-row;
+	list-style-type: none;
+}
+
+header > nav > ul > li {
+	display: table-cell;
+	text-align: center;
+}
+
+header > nav a {
+	display: block;
+	width: 100%;
+}
+
+
+/* Section Layout */
+section#leftcol > h1{
+	grid-area: title;
+}
+#leftcol .p1{
+	grid-area: art1;
+	margin-bottom: 10px;
+}
+#leftcol .p2{
+	grid-area: art2;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+#leftcol .p3{
+	grid-area: art3;
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+#leftcol .p4{
+	grid-area: art4;
+	margin-top: 10px;
+}
+section#leftcol > img{
+	grid-area: pho;
+}
+section#leftcol aside:first-of-type {
+	grid-area: aside1;
+	margin-left: 20px;
+	margin-bottom: 70px;
+	padding-right: 15px;
+}
+section#leftcol aside:last-of-type {
+	grid-area: aside2;
+	margin-right: 60px;
+	margin-bottom: 30px;
+	padding-left: 10px;
+}
+
+section#leftcol img {
+	width: 100%;
+	height: 320px;
+}
+
+
